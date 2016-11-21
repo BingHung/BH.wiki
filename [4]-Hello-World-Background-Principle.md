@@ -2,7 +2,7 @@
 
 - Interface , Implementation
 - OOP Encapsulation
-- In iOS , event diven is the basic (no matter system components or UI components) , it listed to event and decide  what App should do next ?
+- In iOS , event driven is the basic (no matter system components or UI components) , it listened to event and decide  what App should do next ?
 
 1. User touch the screen
 + Touch event driven
