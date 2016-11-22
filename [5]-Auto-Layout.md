@@ -40,4 +40,4 @@
 * Assistant Editor > + (left buttom corner)
 
 # Bottom Layout Guide / Top Layout Guide
-# Attributes INspector > relation / constant / priority
+# Attributes Inspector > relation / constant / priority
